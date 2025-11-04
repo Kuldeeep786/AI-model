@@ -1,0 +1,6 @@
+confluent-kafka==2.3.0
+jsonschema==4.17.3
+fastavro==1.8.2
+python-dotenv==1.0.0
+faker==18.13.0  # For generating sample data
+requests
